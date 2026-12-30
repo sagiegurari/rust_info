@@ -1,8 +1,6 @@
 # rust_info
 
-[![crates.io](https://img.shields.io/crates/v/rust_info.svg)](https://crates.io/crates/rust_info) [![CI](https://github.com/sagiegurari/rust_info/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/rust_info/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/rust_info/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/rust_info)<br>
-[![license](https://img.shields.io/crates/l/rust_info.svg)](https://github.com/sagiegurari/rust_info/blob/master/LICENSE) [![Documentation](https://docs.rs/rust_info/badge.svg)](https://docs.rs/rust_info) [![downloads](https://img.shields.io/crates/d/rust_info.svg)](https://crates.io/crates/rust_info)<br>
-[![Built with cargo-make](https://sagiegurari.github.io/cargo-make/assets/badges/cargo-make.svg)](https://sagiegurari.github.io/cargo-make)
+[![crates.io](https://img.shields.io/crates/v/rust_info.svg)](https://crates.io/crates/rust_info) [![CI](https://github.com/sagiegurari/rust_info/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/rust_info/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/rust_info/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/rust_info) [![license](https://img.shields.io/crates/l/rust_info.svg)](https://github.com/sagiegurari/rust_info/blob/master/LICENSE) [![Documentation](https://docs.rs/rust_info/badge.svg)](https://docs.rs/rust_info) [![downloads](https://img.shields.io/crates/d/rust_info.svg)](https://crates.io/crates/rust_info) [![Built with cargo-make](https://sagiegurari.github.io/cargo-make/assets/badges/cargo-make.svg)](https://sagiegurari.github.io/cargo-make)
 
 > Extracts the current [rust](https://www.rust-lang.org/) compiler information.
 
